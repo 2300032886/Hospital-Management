@@ -1,0 +1,20 @@
+# Backend
+hospital-backend/target/
+hospital-backend/.mvn/
+hospital-backend/.metadata/
+hospital-backend/*.jar
+hospital-backend/*.war
+
+# Frontend
+hospital-frontend/node_modules/
+hospital-frontend/dist/
+hospital-frontend/.vite/
+
+# General
+.git/
+.gitignore
+*.md
+*.log
+.DS_Store
+.env
+.env.local
